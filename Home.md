@@ -8,8 +8,8 @@ This wiki will cover mostly the design side of the code.
 ### How-To
 The manual; read it if you have any questions on how to use the application.
 
-[TFM]
+[[TFM]]
 
 ### Design Documentation
-[Design]
+[[Design]]
 
