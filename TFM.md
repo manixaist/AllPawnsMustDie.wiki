@@ -34,7 +34,7 @@ Just like **New Game**, except you need to provide a starting position represent
 
 ![](https://raw.githubusercontent.com/wiki/manixaist/AllPawnsMustDie/images/TFM_app_loadengine.png)
 
-* ##### Self Exit
+* ##### Exit
   This will close the application, but you probably guessed that.
 
 
