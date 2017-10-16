@@ -3,9 +3,7 @@
 ### Introduction
 Launch the app.  Either you downloaded a released binary or you cloned and compiled the code locally.  It will look pretty minimal on open.
 
-![](./images/TFM_app_firstopen.pgn)
-
-
+[[images/TFM_app_firstopen.pgn]]
 
 
 ### Menu
