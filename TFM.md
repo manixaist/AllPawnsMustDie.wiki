@@ -3,7 +3,9 @@
 ### Introduction
 Launch the app.  Either you downloaded a released binary or you cloned and compiled the code locally.  It will look pretty minimal on open.
 
-[[images/TFM_app_firstopen.pgn]]
+![](https://raw.githubusercontent.com/wiki/manixaist/AllPawnsMustDie/images/TFM_app_firstopen.png)
+
+
 
 
 ### Menu
@@ -15,22 +17,22 @@ Available menu items, sorted by top-level menu name.
 * ##### New Game
   Provided you've loaded an engine (see below), this will open the NewGame form and allow you to choose which color you wish to play as, as well as the time limit for the engine.
 
-[[/images/TFM_app_newgame.pgn]]
+![](https://raw.githubusercontent.com/wiki/manixaist/AllPawnsMustDie/images/TFM_app_newgame.png)
 
 * ##### Self Play
   Just like **New Game**, except you won't pick a color, since you aren't playing.
 
-[[/images/TFM_app_selfplay.pgn]]
+![](https://raw.githubusercontent.com/wiki/manixaist/AllPawnsMustDie/images/TFM_app_selfplay.png)
 
 * ##### New Position...
 Just like **New Game**, except you need to provide a starting position represented by a FEN.
 
-[[/images/TFM_app_newposition.pgn]]
+![](https://raw.githubusercontent.com/wiki/manixaist/AllPawnsMustDie/images/TFM_app_newposition.png)
 
 * ##### Load Engine...
   This is required before you can do much of anything useful.  This will open a standard FileOpen form and you should select the UCI-implementing engine executable of your choice (e.g. f:\engines\stockfish8.exe).
 
-[[/images/TFM_app_loadengine.pgn]]
+![](https://raw.githubusercontent.com/wiki/manixaist/AllPawnsMustDie/images/TFM_app_loadengine.png)
 
 * ##### Self Exit
   This will close the application, but you probably guessed that.
@@ -40,7 +42,7 @@ Just like **New Game**, except you need to provide a starting position represent
 * ##### Show FEN
   Displays the current position of the board (and game) as a FEN string.
 
-[[/images/TFM_app_showfen.pgn]]
+![](https://raw.githubusercontent.com/wiki/manixaist/AllPawnsMustDie/images/TFM_app_showfen.png)
 
 * ##### Undo last move
   Takes back the last player move (as well as the last engine move if it was made).  Cheater.
