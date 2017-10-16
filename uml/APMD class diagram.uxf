@@ -1,0 +1,762 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.2">
+  <zoom_level>4</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>440</x>
+      <y>272</y>
+      <w>96</w>
+      <h>28</h>
+    </coordinates>
+    <panel_attributes>/UciChessEngineCommand/
+--
+
+--
+/+Execute(IChessEngine)/
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>572</x>
+      <y>328</y>
+      <w>96</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>UciGoCommand
+--
+&lt;&lt;readonly&gt;&gt; -moveCommand : string
+--
++Execute(IChessEngine)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>344</x>
+      <y>328</y>
+      <w>68</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>UciInitCommand
+--
+
+--
++Execute(IChessEngine)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>420</x>
+      <y>328</y>
+      <w>68</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>UciNewGameCommand
+--
+
+--
++Execute(IChessEngine)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>496</x>
+      <y>328</y>
+      <w>68</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>UciPositionCommand
+--
+&lt;&lt;readonly&gt;&gt; -fen : string
+--
++Execute(IChessEngine)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>676</x>
+      <y>328</y>
+      <w>92</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>UciIsReadyCommand
+--
+&lt;&lt;readonly&gt;&gt; -stream : StreamWriter
+--
++Execute(IChessEngine)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>776</x>
+      <y>328</y>
+      <w>96</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>UciSetOptionCommand
+--
+&lt;&lt;readonly&gt;&gt; -optionCommand : string
+--
++Execute(IChessEngine)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>880</x>
+      <y>328</y>
+      <w>88</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>UciLoadEngineCommand
+--
+&lt;&lt;readonly&gt;&gt; -fullPathToExe : string
+--
++Execute(IChessEngine)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>480</x>
+      <y>296</y>
+      <w>144</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0;340.0;50.0;340.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>480</x>
+      <y>296</y>
+      <w>248</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0;600.0;50.0;600.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>480</x>
+      <y>296</y>
+      <w>348</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0;850.0;50.0;850.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>480</x>
+      <y>296</y>
+      <w>444</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0;1090.0;50.0;1090.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>368</x>
+      <y>296</y>
+      <w>124</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>290.0;10.0;290.0;50.0;10.0;50.0;10.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>448</x>
+      <y>296</y>
+      <w>44</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>90.0;10.0;90.0;50.0;10.0;50.0;10.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>480</x>
+      <y>296</y>
+      <w>60</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0;130.0;50.0;130.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>404</x>
+      <y>144</y>
+      <w>72</w>
+      <h>44</h>
+    </coordinates>
+    <panel_attributes>ChessGame
+--
+-engine : UCIChessEngine
+-view : IChessBoardView
+-board : ChessBoard
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>404</x>
+      <y>76</y>
+      <w>108</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>APMD_Form
+--
+-chessGame : ChessGame
+-view : ChessBoardView
+--
+-NewGame(string, PieceColor, int) : void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>372</x>
+      <y>92</y>
+      <w>88</w>
+      <h>80</h>
+    </coordinates>
+    <panel_attributes>lt=.&gt;
+&lt;&lt;IChessEngineProcessLoader&gt;&gt;</panel_attributes>
+    <additional_attributes>80.0;180.0;10.0;180.0;10.0;10.0;80.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>296</x>
+      <y>76</y>
+      <w>56</w>
+      <h>24</h>
+    </coordinates>
+    <panel_attributes>Loader injected on 
+creation, then passed
+to engine
+bg=orange</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>348</x>
+      <y>88</y>
+      <w>36</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=.
+</panel_attributes>
+    <additional_attributes>70.0;60.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>520</x>
+      <y>196</y>
+      <w>156</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>UCIChessEngine
+--
+-engineProcessLoader : IChessEngineProcessLoader
+-engineProcess : IChessEngineProcess
+-commandQueue : Queue&lt;CommandExecutionParameters&gt;
+--
++SendCommandAsync(string, string) : void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>520</x>
+      <y>104</y>
+      <w>128</w>
+      <h>68</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;IChessEngine&gt;&gt;
+--
+
+--
++OnChessEngineResponseReceived : event
++OnChessEngineVerboseOutputReceived : event
++LoadEngineProcess(string) : void
++Reset() : void
++SendCommandAsync(string, string) : void
++Quit(): void
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>592</x>
+      <y>168</y>
+      <w>52</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+&lt;&lt;IChessEngine&gt;&gt;</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>532</x>
+      <y>240</y>
+      <w>76</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+&lt;&lt;IChessEngine&gt;&gt;</panel_attributes>
+    <additional_attributes>70.0;10.0;70.0;120.0;10.0;120.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>668</x>
+      <y>44</y>
+      <w>140</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;IChessEngineProcessLoader&gt;&gt;
+--
+
+--
++Start(string, EventHandler) : IChessEngineProcess</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>668</x>
+      <y>100</y>
+      <w>140</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>ChessEngineProcessLoader
+--
+
+--
++Start(string, EventHandler) : IChessEngineProcess</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>736</x>
+      <y>76</y>
+      <w>88</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+&lt;&lt;IChessEngineProcessLoader&gt;&gt;</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>784</x>
+      <y>164</y>
+      <w>96</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;IChessEngineProcess&gt;&gt;
+--
++&lt;&lt;get&gt;&gt; InputStream : StreamWriter
++OnDataReceived : event
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>708</x>
+      <y>228</y>
+      <w>172</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>ChessEngineProcessContainer
+--
++&lt;&lt;get&gt;&gt; InputStream : StreamWriter
++OnDataReceived : event
++&lt;&lt;get&gt;&gt; Disposed : bool
+-disposed : bool
+-engineRawProcess : Process
+--
++ChessEngineProcessContainer(Process) : void
++Dispose() : void
++OnProcessDataReceived(object, DataReceivedEventArgs) : void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>820</x>
+      <y>200</y>
+      <w>72</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+&lt;&lt;IChessEngineProcess&gt;&gt;</panel_attributes>
+    <additional_attributes>10.0;70.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>672</x>
+      <y>132</y>
+      <w>28</w>
+      <h>92</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>50.0;10.0;50.0;210.0;10.0;210.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>416</x>
+      <y>184</y>
+      <w>112</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+&lt;&lt;IChessEngineProcessLoader&gt;&gt;</panel_attributes>
+    <additional_attributes>260.0;80.0;10.0;80.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>440</x>
+      <y>556</y>
+      <w>128</w>
+      <h>132</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;IChessBoardView&gt;&gt;
+--
+
+--
+SetBitmapImages(Bitmap, Size) : void
+Render(object) : void
+GetPiece(int, int) : ChessPiece
+GetSquare(int, int) : BoardSquare
+HighlightSquare(PieceFile, int) : void
+
+HighlightSquares(List&lt;BoardSquare&gt;) : void
+ClearHiglightedSquares() : void
+
+Invalidate() : void
+ChoosePromotionJob() : PieceClass
+        
+&lt;&lt;get/set&gt;&gt;ViewData : ChessBoard
+&lt;&lt;get/set&gt;&gt;Offset : Point
+&lt;&lt;get/set&gt;&gt;Dimensions : Size
+&lt;&lt;get&gt;&gt;BoardRect : Rectangle</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>440</x>
+      <y>712</y>
+      <w>128</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>ChessBoardView
+--
+-disposed : bool
+-viewForm : Windows.Form
+-data : ChessBoard
++&lt;&lt;get/set&gt;&gt;ViewData : ChessBoard
++&lt;&lt;get/set&gt;&gt;Offset : Point
++&lt;&lt;get/set&gt;&gt;Dimensions : Size
++&lt;&lt;get&gt;&gt;BoardRect : Rectangle
+--
++SetBitmapImages(Bitmap, Size) : void
++Render(object) : void
++GetPiece(int, int) : ChessPiece
++GetSquare(int, int) : BoardSquare
++HighlightSquare(PieceFile, int) : void
++HighlightSquares(List&lt;BoardSquare&gt;) : void
++ClearHiglightedSquares() : void
++Invalidate() : void
++ChoosePromotionJob() : PieceClass
++Dispose() : bool</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>496</x>
+      <y>684</y>
+      <w>60</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+&lt;&lt;IChessBoardView&gt;&gt;</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>584</x>
+      <y>504</y>
+      <w>220</w>
+      <h>180</h>
+    </coordinates>
+    <panel_attributes>ChessBoard
+--
++&lt;&lt;get&gt;&gt;Moves : List&lt;MoveInformation&gt; 
++&lt;&lt;get&gt;&gt;WhitePieces : List&lt;ChessPiece&gt; 
++&lt;&lt;get&gt;&gt;BlackPieces : List&lt;ChessPiece&gt; 
++&lt;&lt;get&gt;&gt;ActivePlayer : PieceColor 
++&lt;&lt;get&gt;&gt;HalfMoveCount : int
++&lt;&lt;get&gt;&gt;FullMoveCount : int
++&lt;&lt;get&gt;&gt;WhiteCastlingRights : BoardSide 
++&lt;&lt;get&gt;&gt;BlackCastlingRights : BoardSide 
++&lt;&lt;get&gt;&gt;InitialFEN : string 
++&lt;&lt;get&gt;&gt;CurrentFEN : string
++&lt;&lt;get/set&gt;&gt;ThinkingText : string
++&lt;&lt;get/set&gt;&gt;ActivePlayerCastlingRights : BoardSide 
++&lt;&lt;get/set&gt;&gt;OpponentPlayerCastlingRights : BoardSide
+-moveHistory : List&lt;MoveInformation&gt;
+-whitePieces : List&lt;ChessPiece&gt;
+-blackPieces : List&lt;ChessPiece&gt;
+--
++NewGame() : void
++NewPosition(string) : void
++MovePiece(ref MoveInformation) : void
++CanPlayerCastle() : bool
++PromotePiece(PieceFile, int, PieceFile, int, PieceClass, MoveInformation) : void
++FindPieceAt(PieceFile, int) : ChessPiece
++GetKing(PieceColor) : ChessPiece
++RevertLastMove() : void
++Reset() : void
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>740</x>
+      <y>132</y>
+      <w>12</w>
+      <h>104</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>10.0;240.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>828</x>
+      <y>556</y>
+      <w>116</w>
+      <h>132</h>
+    </coordinates>
+    <panel_attributes>ChessPiece
+--
++&lt;&lt;get&gt;&gt;Color : PieceColor
++&lt;&lt;get&gt;&gt;Job : PieceClass
++&lt;&lt;get&gt;&gt;Rank : int
++&lt;&lt;get&gt;&gt;File : PieceFile
++&lt;&lt;get/set&gt;&gt;Deployed : bool
++&lt;&lt;get/set&gt;&gt;Captured : bool
+
+-promotionClass : PieceClass
+-isReadyForPromotion : bool
+-color : PieceColor
+-job : PieceClass
+-rank : int
+-file : PieceFile
+-deployed : bool
+-captured : bool
+--
++Move(PieceFile, int) : void
++PromoteOnNextMove(PieceClass) : void
++Demote() : void
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>800</x>
+      <y>584</y>
+      <w>36</w>
+      <h>12</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>70.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>644</x>
+      <y>372</y>
+      <w>160</w>
+      <h>112</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;static&gt;&gt;
+FenParser
+--
+
+--
++ExtractPieces(string) : List&lt;ChessPiece&gt;
++ExtractActivePlayer(string) : PieceColor
++ExtractEnPassantTarget(string, BoardSquare) : bool
++ExtractCastlingRights(string, BoardSide, BoardSide) : void
++ExtractMoveCounts(string, int, int) : void
++ApplyMoveToFEN(string, string) : string
++ExpandRank(string, int) : string
++CollapseRank(string, int) : string
++InsertPiece(string, char, int, int) : string
++RemovePiece(string, int, int, char) : string
++PieceAtBoardPosition(string, int, int) : char</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>708</x>
+      <y>480</y>
+      <w>12</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>564</x>
+      <y>680</y>
+      <w>132</w>
+      <h>124</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>310.0;10.0;310.0;290.0;10.0;290.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>292</x>
+      <y>168</y>
+      <w>300</w>
+      <h>352</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>730.0;860.0;10.0;860.0;10.0;10.0;280.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>352</x>
+      <y>272</y>
+      <w>64</w>
+      <h>24</h>
+    </coordinates>
+    <panel_attributes>Various commands the
+engine can execute
+via &lt;&lt;Command&gt;&gt; pattern
+bg=orange
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>380</x>
+      <y>292</y>
+      <w>40</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=.
+</panel_attributes>
+    <additional_attributes>80.0;60.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>904</x>
+      <y>152</y>
+      <w>52</w>
+      <h>24</h>
+    </coordinates>
+    <panel_attributes>minimal wrapping
+of Process
+bg=orange</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>876</x>
+      <y>160</y>
+      <w>36</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>10.0;60.0;70.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>360</x>
+      <y>372</y>
+      <w>272</w>
+      <h>112</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;static&gt;&gt;
+LegalChessMoveGenerator
+--
+
+--
++IsSquareInCheck(ChessBoard, PieceFile, int, PieceColor) : bool
++CanPieceTargetSquare(ChessBoard, ChessPiece, PieceFile, int) : bool
++SquareIsFreeOrContainsOpponent(int, int, ChessBoard, PieceColor, bool) : bool
++GetLegalMoves(ChessPiece, ChessBoard) : List&lt;BoardSquare&gt;
+&lt;&lt;delegate&gt;&gt;CheckPieceTargets(ChessPiece, int, int, ChessBoard, List&lt;BoardSquare&gt;) : void
+&lt;&lt;CheckPieceTargets&gt;&gt;+CheckLinearTargets(ChessPiece, int, int, ChessBoard, List&lt;BoardSquare&gt;) : void
++GetLegalMoves_Pawn(ChessPiece, ChessBoard) : List&lt;BoardSquare&gt;
++GetLegalMoves_Knight(ChessPiece, ChessBoard) : List&lt;BoardSquare&gt;
++GetLegalMoves_Bishop(ChessPiece, ChessBoard) : List&lt;BoardSquare&gt;
++GetLegalMoves_Rook(ChessPiece, ChessBoard) : List&lt;BoardSquare&gt;
++GetLegalMoves_Queen(ChessPiece, ChessBoard) : List&lt;BoardSquare&gt;
++GetLegalMoves_King(ChessPiece, ChessBoard) : List&lt;BoardSquare&gt;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>320</x>
+      <y>176</y>
+      <w>92</w>
+      <h>252</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>100.0;610.0;10.0;610.0;10.0;10.0;210.0;10.0</additional_attributes>
+  </element>
+</diagram>
